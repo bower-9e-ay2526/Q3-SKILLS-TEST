@@ -1,0 +1,15 @@
+.container{
+    border: 2px solid rgb(128, 160, 181);
+    width: 30% ;
+    text-align: center;
+    background-color: #ceecf5;
+    
+}
+
+body{
+    background: linear-gradient(to right, #fff8b4
+, #feaf7b);
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Outfit", sans-serif;
+}
